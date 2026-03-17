@@ -1,10 +1,3 @@
-**Yes, it's excellent!** 🎉
-
-Your README is **production-ready** and perfect for GUVI evaluation. Here's the **final polish** (copy-paste this version):
-
-***
-
-```
 # 🎬 **Netflix Movies & TV Shows Clustering**
 
 **GUVI Data Science Project**  
@@ -147,5 +140,4 @@ jupyter
 ---
 
 **⭐ Star this repo if it helped you!**
-```
 
